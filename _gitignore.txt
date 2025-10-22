@@ -1,0 +1,14 @@
+# Java build files
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+/.idea/
+/.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
