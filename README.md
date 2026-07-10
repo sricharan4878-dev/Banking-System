@@ -1,6 +1,6 @@
 # Bank Account Management System
 
-**Student:** RA2411003011554 | Gummudu Venkata Prudhvi Krishna
+**Student:** RA2411003011541 | Bandaru Chaitanya Satya Sri Charan
 
 A simple console-based Bank Account Management System built using Java and Object-Oriented Programming.
 
@@ -23,4 +23,4 @@ A simple console-based Bank Account Management System built using Java and Objec
 
 ---
 
-👨‍💻 *Developed by RA2411003011554 — Gummudu Venkata Prudhvi Krishna*
+👨‍💻 *Developed by RA2411003011541 — Bandaru Chaitanya Satya Sri Charan*
